@@ -1,10 +1,9 @@
-Welcome to the ECOM-MERN wiki!
 
 # 📘 Requirement Analysis Document (RAD)
 
-## 🛒 Project Title: Global E-commerce Platform  
+## 🛒 Project Title: ECOM-MERN
 **Tech Stack**: MERN Stack (MongoDB, Express.js, React, Node.js)  
-**Prepared By**: [Your Name or Team Name]  
+**Prepared By**: Shammi Nethupul AKA CYCO
 **Date**: 2025-07-31  
 **Version**: 1.0
 
