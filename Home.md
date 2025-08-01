@@ -1,212 +1,143 @@
+# 🛍️ Olly – Online Clothing Shop
 
-# 📘 Requirement Analysis Document (RAD)
-
-## 🛒 Project Title: ECOM-MERN
-**Tech Stack**: MERN Stack (MongoDB, Express.js, React, Node.js)  
-**Prepared By**: Shammi Nethupul AKA CYCO
-**Date**: 2025-07-31  
-**Version**: 1.0
+## 📁 Category
+**E-Commerce Clothing Website**
 
 ---
 
-## 1. Project Overview
+## 1. 🧾 Overview
 
-The platform is a global e-commerce solution for selling **physical products**. It supports Admin, Vendor, Staff, and Customer roles. It will handle inventory, payments, delivery, and analytics, and later support multi-language and multi-currency.
-
----
-
-## 2. Business Objectives
-
-- Enable secure and scalable global online product sales
-- Provide flexible vendor onboarding and management
-- Support multiple payment and shipping methods
-- Deliver an intuitive and responsive user experience
-- Offer advanced admin tools and analytics
+**Olly** is an online platform for purchasing women's clothing, specializing in **blouses, skirts, and frocks**. The system supports **multiple clothing sizes**, secure **online payments**, and includes a **stock management system**. It features **user accounts** for buyers and an **admin dashboard** for store management.
 
 ---
 
-## 3. Stakeholders
+## 2. ✅ Functional Requirements
 
-| Role      | Responsibility                                  |
-|-----------|--------------------------------------------------|
-| Admin     | Full system access, moderation, configuration    |
-| Vendor    | Product and order management                    |
-| Staff     | Order fulfillment and support                    |
-| Customer  | Browsing, purchasing, tracking orders           |
+### 2.1 👗 User Features (Buyers)
 
----
+- **Browse Products**
+  - Categories: Blouse, Skirt, Frock  
+  - Filters: Size, Category, Availability  
 
-## 4. Functional Requirements
+- **Product Details Page**
+  - Product name  
+  - Product images  
+  - Description  
+  - Available sizes  
+  - Price  
+  - Availability (In-stock / Out-of-stock)  
 
-### 4.1 User Management
+- **User Registration & Login**
+  - Sign up / Sign in using email and password  
+  - Forgot password / reset via email  
 
-- Registration and login (email + Google)
-- Role-based access (Admin, Vendor, Staff, Customer)
-- Profile and password management
-- Address book with multiple addresses
+- **Shopping Cart**
+  - Add / Remove items  
+  - Update item quantities  
+  - View subtotal and total  
 
-### 4.2 Product Management
+- **Checkout**
+  - Enter shipping details  
+  - Select size  
+  - Make online payment via:
+    - Credit/Debit Card  
+    - QR Payment  
+    - Mobile Payment  
 
-- Category and subcategory creation
-- Product CRUD with multiple variants (size, color)
-- Image galleries for products
-- Inventory/stock control
+- **Order Confirmation & Receipt**
+  - Post-payment confirmation page  
+  - Auto-generate downloadable receipt (PDF or print)  
+  - Email receipt to buyer with order summary  
 
-### 4.3 Shopping Features
-
-- Add to cart, modify cart, wishlist
-- Discount banners on home page
-- Coupons and referral programs
-- Cart persistence across sessions
-
-### 4.4 Order & Checkout Management
-
-- Address selection during checkout
-- Order placement with PayHere, Stripe, or COD
-- Order status tracking
-- Downloadable invoices (PDF)
-
-### 4.5 Vendor System
-
-- Vendor registration and approval
-- Vendor dashboard: sales, orders, products
-- Vendor-specific analytics and stock control
-
-### 4.6 Payment Integration
-
-- Stripe and PayHere API integration
-- Secure payment flow and confirmation
-- Refund handling (admin)
-- COD (Cash on Delivery) support
-
-### 4.7 Shipping & Delivery
-
-- In-house and third-party delivery options
-- Real-time tracking via courier APIs
-- Delivery status updates
-- Region-based shipping cost logic
-
-### 4.8 Admin Features
-
-- Custom admin dashboard with charts and KPIs
-- Manage users, products, orders, and vendors
-- Coupon and discount rule configuration
-- Review moderation system
-
-### 4.9 Notifications
-
-- Email alerts: order confirmations, delivery updates
-- Optional SMS notifications (Phase 2)
-- Admin/vendor alerts for new orders
-
-### 4.10 Reviews & Ratings
-
-- Customers can rate and review products
-- Media (images) in reviews
-- Admin moderation before publishing
-- Product average ratings
+- **Order History**
+  - View past orders  
+  - Order status: `Processing`, `Shipped`, `Delivered`, `Cancelled`
 
 ---
 
-## 5. Non-Functional Requirements
+### 2.2 🛠️ Admin Features
 
-| Requirement     | Description                                      |
-|------------------|--------------------------------------------------|
-| **Performance**   | Fast page load, lazy loading, MongoDB indexing |
-| **Scalability**   | Microservice-ready, scalable APIs              |
-| **Responsiveness**| Mobile, tablet, desktop support                 |
-| **SEO**           | SEO-friendly URLs, metadata, sitemap (React SSR/PWA) |
-| **Security**      | JWT auth, secure cookies, HTTPS, validation     |
-| **Localization**  | Multi-language and currency (Phase 2)           |
-| **Backup**        | Daily database backups and restore capability   |
+- **Admin Dashboard**
+  - View order summary  
+  - Registered customers count  
+  - Total income  
+  - Low stock alerts  
 
----
+- **Product Management**
+  - Add new products (with images, description, category, sizes)  
+  - Edit / Delete products  
+  - Update stock by size  
 
-## 6. Technology Stack
+- **Order Management**
+  - View all orders  
+  - Change order status  
+  - Print invoices  
+  - Track payments  
 
-| Layer         | Technology                         |
-|---------------|-------------------------------------|
-| Frontend      | React.js + Tailwind CSS             |
-| State Mgmt    | Redux Toolkit or Zustand            |
-| Backend       | Node.js with Express.js             |
-| Database      | MongoDB (Mongoose ORM)              |
-| Auth          | JWT + OAuth (Google login)          |
-| Payments      | Stripe, PayHere                     |
-| Hosting       | TBD (Vercel, Render, AWS, etc.)     |
-| Deployment    | Docker (Optional), CI/CD via GitHub |
-| Others        | PDFKit/Dompdf, Nodemailer, i18next  |
+- **User Management**
+  - View all registered users  
+  - Delete suspicious or inactive accounts  
 
----
-
-## 7. Future Enhancements (Phase 2+)
-
-- Multi-language & currency support
-- Progressive Web App (PWA)
-- Mobile app (React Native or Expo)
-- Loyalty/points system
-- AI-powered recommendations
-- Affiliate/Referral dashboard
-- Blog or content marketing module
+- **Reports**
+  - Daily / Monthly sales reports  
+  - Stock report per category and size  
 
 ---
 
-## 8. Deployment Plan (Initial)
+## 3. ⚙️ Non-Functional Requirements
 
-- Docker-based local dev setup
-- GitHub repository and version control
-- CI/CD with GitHub Actions or Vercel
-- Production domain and subdomain management
-- Centralized error logging (e.g., Sentry)
+- **Performance**  
+  - Page load time under 3 seconds  
 
----
+- **Security**  
+  - SSL certificate (HTTPS)  
+  - Encrypted password storage  
+  - Secure payment gateway integration  
 
-## 9. Assumptions
+- **Responsive Design**  
+  - Optimized for Mobile, Tablet, and Desktop  
 
-- Admin approves all vendors before access
-- All product data can be imported or added via UI
-- Initial deployment supports English and single currency
-- Real-time tracking available only for courier-supported regions
-
----
-
-## 10. Risks & Mitigation
-
-| Risk                                 | Mitigation                                  |
-|--------------------------------------|----------------------------------------------|
-| API downtime (payment/shipping)      | Use fallbacks and retries                    |
-| Product stock mismatches             | Real-time stock syncing and validation       |
-| Security breaches                    | Regular audits, auth tokens, input sanitation |
-| Poor vendor experience               | Admin training, vendor dashboard UX testing  |
+- **Availability**  
+  - 24/7 uptime with **99.9% availability**
 
 ---
 
-## 11. Acceptance Criteria
+## 4. 🧑‍💻 Technology Stack (Suggested)
 
-- Fully functional and responsive MVP live on production
-- All MVP use cases are testable and pass QA
-- Payments and orders flow from start to finish without errors
-- Admin dashboard displays key metrics correctly
-- Proper role-based permissions across the platform
-
----
-
-## 12. Deliverables
-
-- Complete MERN Stack Source Code (Frontend + Backend)
-- Postman Collection for API Testing
-- Admin and Vendor Guides
-- Deployment Instructions
-- Wireframes (if applicable)
-- CI/CD setup and `.env` configuration documentation
+- **Frontend**: React.js + Tailwind CSS  
+- **Backend**: Node.js + Express  
+- **Database**: MongoDB  
+- **Authentication**: JWT or Firebase Auth  
+- **Payment Integration**: Stripe / PayHere / PayPal  
+- **Hosting**
+  - Frontend: Vercel / Netlify  
+  - Backend: Render / Railway
 
 ---
 
-## 13. References
+## 5. 📄 Receipts & Common E-commerce Situations
 
-- Stripe API Docs  
-- PayHere API Docs  
-- React + Express Boilerplate Guides  
-- Courier API Docs (DHL, FedEx, etc.)
+### 🧾 Receipts
+- Contains:
+  - Buyer name  
+  - Date  
+  - Item names  
+  - Sizes  
+  - Quantities  
+  - Price  
+  - Total  
+  - Order ID  
+- Automatically emailed to customer (PDF format)  
+- Available for download from order history
 
 ---
 
+### 🚚 Delivery Scenarios
+- Estimated Delivery Date shown per region  
+- **Track Order** feature (future scope)
+
+---
+
+### 🔄 Return / Exchange Policy (Optional)
+- Return window: **7 days**  
+- Exchange option if the **wrong size** is received  
