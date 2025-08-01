@@ -1,4 +1,4 @@
-# 🛍️ Olly – Online Clothing Shop
+# 🛍️ Online Clothing Shop
 
 ## 📁 Category
 **E-Commerce Clothing Website**
@@ -7,7 +7,7 @@
 
 ## 1. 🧾 Overview
 
-**Olly** is an online platform for purchasing women's clothing, specializing in **blouses, skirts, and frocks**. The system supports **multiple clothing sizes**, secure **online payments**, and includes a **stock management system**. It features **user accounts** for buyers and an **admin dashboard** for store management.
+an online platform for purchasing women's clothing, specializing in **blouses, skirts, and frocks**. The system supports **multiple clothing sizes**, secure **online payments**, and includes a **stock management system**. It features **user accounts** for buyers and an **admin dashboard** for store management.
 
 ---
 
