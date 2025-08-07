@@ -2,9 +2,6 @@
 
 __Creation Date:__ Aug 07, 2025  
 __Created By:__ shammi nethupul  
-[View most recent version on Tango.ai](https://app.tango.us/app/workflow/8771a3a0-375b-4427-b99d-5b09ec78dd65?utm_source=markdown&utm_medium=markdown&utm_campaign=workflow%20export%20links)
-
-
 
 ***
 
